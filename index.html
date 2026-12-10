@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HidraMax — Hidrata tu energía</title>
+  <meta name="description" content="HidraMax es la bebida hidratante que repone electrolitos y sales minerales. Descubre nuestros sabores: Mora Azul, Frutos Rojos, Coco y Citrus." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { navy: '#061E43', cyan: '#00BDF2', mora: '#1D4ED8', rojos: '#DC2626', coco: '#0EA5E9', citrus: '#F97316' }, fontFamily: { display: ['"Barlow Condensed"', 'sans-serif'], sans: ['"Plus Jakarta Sans"', 'sans-serif'] } } } };
+  </script>
+  <style>
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+    .hero-droplets { background-color: #c7cdd4; background-image: radial-gradient(circle at 15% 25%, rgba(255,255,255,.45) 0, transparent 3px), radial-gradient(circle at 35% 70%, rgba(255,255,255,.35) 0, transparent 2px), radial-gradient(circle at 60% 20%, rgba(255,255,255,.4) 0, transparent 3.5px), radial-gradient(circle at 80% 65%, rgba(6,30,67,.08) 0, transparent 4px), radial-gradient(circle at 25% 85%, rgba(255,255,255,.4) 0, transparent 2.5px), linear-gradient(180deg,#cfd4da 0%,#c4cbd3 72%,#9aa3ae 100%); background-size: 180px 180px,140px 140px,220px 220px,160px 160px,200px 200px,100% 100%; }
+    .bottle-blend { -webkit-mask-image: linear-gradient(to right,transparent 0%,black 16%,black 84%,transparent 100%),linear-gradient(to bottom,transparent 0%,black 12%,black 84%,transparent 100%); -webkit-mask-composite: source-in; mask-image: linear-gradient(to right,transparent 0%,black 16%,black 84%,transparent 100%),linear-gradient(to bottom,transparent 0%,black 12%,black 84%,transparent 100%); mask-composite: intersect; }
+    .btn-angular { clip-path: polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%); }
+    .diag-slash { transform: skewX(-18deg); }
+    .splash-float { animation: splashFloat 5s ease-in-out infinite; }
+    @keyframes splashFloat { 0%,100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-6px) scale(1.02); } }
+  </style>
+</head>
+<body class="bg-white text-navy font-sans antialiased selection:bg-cyan selection:text-navy overflow-x-hidden">
+<header class="sticky top-0 inset-x-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-18 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3 shrink-0"><img src="assets/logo.jpg" alt="HidraMax" class="h-10 sm:h-11 w-auto object-contain" /></a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-bold uppercase tracking-wider">
+      <a href="index.html" class="relative py-1 text-navy after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-cyan">Inicio</a>
+      <a href="sabores.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors">Sabores</a>
+      <a href="beneficios.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors">Beneficios</a>
+      <a href="nosotros.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors">Nosotros</a>
+      <a href="donde-comprar.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors">Dónde comprar</a>
+      <a href="contacto.html" class="btn-angular bg-navy text-white px-6 py-2.5 hover:bg-cyan hover:text-navy transition-colors">Contacto</a>
+    </nav>
+    <button id="menu-btn" class="md:hidden p-2 text-navy hover:bg-slate-100" aria-label="Abrir menú"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </div>
+  <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2 text-sm font-bold uppercase tracking-wider">
+    <a href="index.html" class="block py-2 text-cyan">Inicio</a><a href="sabores.html" class="block py-2 text-navy">Sabores</a><a href="beneficios.html" class="block py-2 text-navy">Beneficios</a><a href="nosotros.html" class="block py-2 text-navy">Nosotros</a><a href="donde-comprar.html" class="block py-2 text-navy">Dónde comprar</a><a href="contacto.html" class="btn-angular inline-block bg-navy text-white px-6 py-2.5 mt-2">Contacto</a>
+  </div>
+</header>
+<main>
+<section class="hero-droplets relative overflow-hidden pt-10 pb-0 lg:pt-16">
+  <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true"><div class="absolute -right-24 top-0 w-1/2 h-full bg-white/20 diag-slash hidden lg:block"></div><div class="absolute right-12 top-10 w-24 h-72 bg-cyan/15 diag-slash"></div><div class="absolute -left-16 bottom-16 w-48 h-24 bg-navy/10 diag-slash"></div></div>
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12 lg:pb-16 grid lg:grid-cols-12 gap-8 lg:gap-6 items-center">
+    <div class="lg:col-span-6 space-y-6 z-10">
+      <div class="hero-reveal inline-flex items-center gap-2.5 bg-navy text-white text-xs font-bold uppercase tracking-[0.2em] px-4 py-1.5 btn-angular"><span class="w-2 h-2 bg-cyan"></span>Hidratación de alto rendimiento · 600 mL</div>
+      <h1 class="hero-reveal font-display italic font-extrabold text-5xl sm:text-6xl lg:text-[5.25rem] uppercase leading-[0.9] tracking-tight text-navy">Hidrata tu <span class="text-cyan">energía</span> en cada gota.</h1>
+      <p class="hero-reveal text-base sm:text-lg text-slate-600 max-w-xl leading-relaxed font-medium">Repone electrolitos, magnesio y vitaminas B3 y B6 al instante. Diseñada para deportistas, jornadas bajo el sol y toda la familia.</p>
+      <div class="hero-reveal flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-7 pt-2">
+        <a href="sabores.html" class="btn-angular group inline-flex items-center justify-center gap-3 bg-cyan text-navy font-extrabold uppercase tracking-wider text-sm px-8 py-4 shadow-lg shadow-cyan/25 hover:bg-navy hover:text-white transition-all"><span>Descubre los sabores</span><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+        <a href="beneficios.html" class="group inline-flex items-center gap-2 text-navy font-extrabold uppercase tracking-wider text-sm py-2 border-b-2 border-cyan hover:text-cyan"><span>Conoce los beneficios</span></a>
+      </div>
+    </div>
+    <div class="lg:col-span-6 relative z-10 flex justify-center items-center"><div class="absolute inset-x-10 bottom-2 h-10 bg-navy/25 blur-xl rounded-full"></div><div class="absolute -inset-4 bg-gradient-to-tr from-cyan/15 via-transparent to-navy/10 blur-2xl"></div><svg class="splash-float absolute -top-4 right-4 w-16 h-16 text-cyan/40" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d="M32 6C32 6 18 24 18 35C18 42.7 24.3 49 32 49C39.7 49 46 42.7 46 35C46 24 32 6 32 6Z"/><circle cx="52" cy="18" r="3.5"/><circle cx="12" cy="22" r="2.5"/></svg><div class="hero-image relative w-full max-w-2xl"><img src="assets/botellas.jpg" alt="Botellas HidraMax de 600 mL: Mora Azul, Frutos Rojos, Coco y Citrus" class="bottle-blend w-full h-auto object-contain drop-shadow-[0_24px_30px_rgba(6,30,67,0.28)]"/></div></div>
+  </div>
+  <div class="relative z-10 w-full bg-navy text-white py-4 border-t-4 border-cyan"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-center sm:justify-between gap-y-2 gap-x-6 font-display italic font-extrabold text-lg sm:text-2xl tracking-wider uppercase"><span>ELECTROLITOS</span><span class="text-cyan">/</span><span>MAGNESIO</span><span class="text-cyan">/</span><span>VITAMINAS B3 + B6</span></div></div>
+</section>
+<section class="py-16 lg:py-24 bg-navy text-white"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12"><div><p class="text-cyan font-bold uppercase tracking-widest text-xs mb-2">4 sabores refrescantes</p><h2 class="font-display italic font-extrabold text-4xl sm:text-5xl uppercase">Elige tu favorito</h2></div><a href="sabores.html" class="text-cyan font-semibold hover:underline">Ver catálogo completo →</a></div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<a href="sabores.html#mora-azul" class="flavor-card group bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-mora hover:bg-mora/20 transition-all"><span class="inline-block w-3 h-3 rounded-full bg-blue-500 mb-4"></span><h3 class="font-display italic font-bold text-2xl uppercase mb-2 group-hover:text-cyan">Mora Azul</h3><p class="text-sm text-slate-300">Intenso, fresco y perfecto para entrenamientos exigentes.</p></a>
+<a href="sabores.html#frutos-rojos" class="flavor-card group bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-rojos hover:bg-rojos/20 transition-all"><span class="inline-block w-3 h-3 rounded-full bg-red-500 mb-4"></span><h3 class="font-display italic font-bold text-2xl uppercase mb-2 group-hover:text-red-400">Frutos Rojos</h3><p class="text-sm text-slate-300">Equilibrio vibrante de fresa, frambuesa y zarzamora.</p></a>
+<a href="sabores.html#coco" class="flavor-card group bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-coco hover:bg-coco/20 transition-all"><span class="inline-block w-3 h-3 rounded-full bg-sky-300 mb-4"></span><h3 class="font-display italic font-bold text-2xl uppercase mb-2 group-hover:text-sky-300">Coco</h3><p class="text-sm text-slate-300">Suave, ligero y sumamente hidratante bajo el sol.</p></a>
+<a href="sabores.html#citrus" class="flavor-card group bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-citrus hover:bg-citrus/20 transition-all"><span class="inline-block w-3 h-3 rounded-full bg-orange-500 mb-4"></span><h3 class="font-display italic font-bold text-2xl uppercase mb-2 group-hover:text-orange-400">Citrus</h3><p class="text-sm text-slate-300">Explosión cítrica de naranja, mandarina y limón.</p></a>
+</div></div></section>
+<section class="py-16 lg:py-24 bg-slate-50"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="max-w-2xl mb-12"><p class="text-cyan font-bold uppercase tracking-widest text-xs mb-2">Para cada momento</p><h2 class="font-display italic font-extrabold text-4xl sm:text-5xl uppercase text-navy">Diseñada para quienes no se detienen</h2></div><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><h3 class="font-bold text-lg text-navy mb-2">Deportistas y gimnasios</h3><p class="text-sm text-slate-600">Recupera sales minerales y mejora tu rendimiento físico.</p></div>
+<div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><h3 class="font-bold text-lg text-navy mb-2">Personas activas</h3><p class="text-sm text-slate-600">Mantén tu energía estable durante todo el día.</p></div>
+<div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><h3 class="font-bold text-lg text-navy mb-2">Trabajo bajo el sol</h3><p class="text-sm text-slate-600">Hidratación rápida para jornadas intensas de calor o campo.</p></div>
+<div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><h3 class="font-bold text-lg text-navy mb-2">Toda la familia</h3><p class="text-sm text-slate-600">Sabor refrescante y natural que todos disfrutan.</p></div>
+</div></div></section>
+<section class="py-16 bg-cyan text-white text-center"><div class="max-w-3xl mx-auto px-4 space-y-6"><h2 class="font-display italic font-extrabold text-4xl sm:text-5xl uppercase">¿Listo para probar HidraMax?</h2><p class="text-white/90 text-lg">Encuentra tu punto de venta más cercano o contáctanos directamente.</p><div class="flex flex-wrap justify-center gap-4"><a href="donde-comprar.html" class="bg-navy text-white font-bold px-8 py-3.5 rounded-full hover:bg-white hover:text-navy">Dónde comprar</a><a href="contacto.html" class="bg-white text-navy font-bold px-8 py-3.5 rounded-full hover:bg-navy hover:text-white">Contáctanos</a></div></div></section>
+</main>
+<footer class="bg-navy text-slate-300 py-10 border-t border-white/10"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm"><p>© 2026 HidraMax. Hidrata tu energía.</p><div class="flex gap-6"><a href="sabores.html" class="hover:text-cyan">Sabores</a><a href="beneficios.html" class="hover:text-cyan">Beneficios</a><a href="contacto.html" class="hover:text-cyan">Contacto</a></div></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>
+document.getElementById('menu-btn').addEventListener('click',()=>document.getElementById('mobile-menu').classList.toggle('hidden'));
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){gsap.from('.hero-reveal',{y:28,opacity:0,duration:.7,stagger:.12,ease:'power3.out'});gsap.from('.hero-image',{scale:.94,opacity:0,duration:.85,delay:.2,ease:'power3.out'});}
+</script>
+</body>
+</html>
