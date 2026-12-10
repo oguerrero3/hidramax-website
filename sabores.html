@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabores — HidraMax</title>
+  <meta name="description" content="Descubre los 4 sabores de HidraMax en presentación de 600 mL: Mora Azul, Frutos Rojos, Coco y Citrus." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#061E43',
+            cyan: '#00BDF2',
+            mora: '#1D4ED8',
+            rojos: '#DC2626',
+            coco: '#0EA5E9',
+            citrus: '#F97316',
+          },
+          fontFamily: {
+            display: ['"Barlow Condensed"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .btn-angular { clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); }
+    .diag-slash { transform: skewX(-18deg); }
+  </style>
+</head>
+<body class="bg-white text-navy font-sans antialiased selection:bg-cyan selection:text-navy overflow-x-hidden">
+
+  <!-- Navegación sticky -->
+  <header class="sticky top-0 inset-x-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-18 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <img src="assets/logo.jpg" alt="HidraMax" class="h-10 sm:h-11 w-auto object-contain" />
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-bold uppercase tracking-wider">
+        <a href="index.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-cyan after:transition-all after:duration-300">Inicio</a>
+        <a href="sabores.html" class="relative py-1 text-navy after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-cyan">Sabores</a>
+        <a href="beneficios.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-cyan after:transition-all after:duration-300">Beneficios</a>
+        <a href="nosotros.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-cyan after:transition-all after:duration-300">Nosotros</a>
+        <a href="donde-comprar.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-cyan after:transition-all after:duration-300">Dónde comprar</a>
+        <a href="contacto.html" class="btn-angular bg-navy text-white px-6 py-2.5 hover:bg-cyan hover:text-navy transition-colors duration-300">Contacto</a>
+      </nav>
+      <button id="menu-btn" class="md:hidden p-2 text-navy hover:bg-slate-100" aria-label="Abrir menú">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2 text-sm font-bold uppercase tracking-wider">
+      <a href="index.html" class="block py-2 text-navy hover:text-cyan">Inicio</a>
+      <a href="sabores.html" class="block py-2 text-cyan">Sabores</a>
+      <a href="beneficios.html" class="block py-2 text-navy hover:text-cyan">Beneficios</a>
+      <a href="nosotros.html" class="block py-2 text-navy hover:text-cyan">Nosotros</a>
+      <a href="donde-comprar.html" class="block py-2 text-navy hover:text-cyan">Dónde comprar</a>
+      <a href="contacto.html" class="btn-angular inline-block bg-navy text-white px-6 py-2.5 mt-2">Contacto</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Encabezado de página -->
+    <section class="bg-navy text-white py-14 lg:py-20 relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <p class="text-cyan font-bold uppercase tracking-[0.2em] text-xs mb-3">Presentación 600 mL</p>
+        <h1 class="font-display italic font-extrabold text-5xl sm:text-6xl uppercase leading-none mb-4">
+          Nuestros <span class="text-cyan">Sabores</span>
+        </h1>
+        <p class="text-slate-300 max-w-2xl text-lg">Cuatro fórmulas refrescantes diseñadas para hidratarte rápido y acompañar tu ritmo diario.</p>
+      </div>
+    </section>
+
+    <!-- Catálogo de sabores -->
+    <section class="py-16 lg:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Mora Azul -->
+        <article id="mora-azul" class="border-2 border-slate-100 rounded-2xl p-8 hover:border-mora transition-colors bg-white shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <span class="btn-angular bg-mora text-white text-xs font-bold uppercase tracking-wider px-4 py-1">600 mL</span>
+            <span class="w-4 h-4 rounded-full bg-mora"></span>
+          </div>
+          <h2 class="font-display italic font-extrabold text-3xl uppercase text-navy mb-3">Mora Azul</h2>
+          <p class="text-slate-600 mb-4">Sabor intenso y refrescante con el balance exacto de electrolitos para entrenamientos de alta exigencia y recuperación rápida.</p>
+          <p class="text-xs font-bold uppercase tracking-wider text-mora">Ideal para: Deportes de resistencia y gimnasio</p>
+        </article>
+
+        <!-- Frutos Rojos -->
+        <article id="frutos-rojos" class="border-2 border-slate-100 rounded-2xl p-8 hover:border-rojos transition-colors bg-white shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <span class="btn-angular bg-rojos text-white text-xs font-bold uppercase tracking-wider px-4 py-1">600 mL</span>
+            <span class="w-4 h-4 rounded-full bg-rojos"></span>
+          </div>
+          <h2 class="font-display italic font-extrabold text-3xl uppercase text-navy mb-3">Frutos Rojos</h2>
+          <p class="text-slate-600 mb-4">Combinación vibrante de fresa, frambuesa y zarzamora que revitaliza tu cuerpo después de cualquier actividad física.</p>
+          <p class="text-xs font-bold uppercase tracking-wider text-rojos">Ideal para: Fútbol, básquetbol y cardio</p>
+        </article>
+
+        <!-- Coco -->
+        <article id="coco" class="border-2 border-slate-100 rounded-2xl p-8 hover:border-coco transition-colors bg-white shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <span class="btn-angular bg-coco text-white text-xs font-bold uppercase tracking-wider px-4 py-1">600 mL</span>
+            <span class="w-4 h-4 rounded-full bg-sky-300 border border-slate-300"></span>
+          </div>
+          <h2 class="font-display italic font-extrabold text-3xl uppercase text-navy mb-3">Coco</h2>
+          <p class="text-slate-600 mb-4">Suave, ligero y sumamente refrescante. La opción favorita para hidratarse bajo el sol o en jornadas largas de trabajo.</p>
+          <p class="text-xs font-bold uppercase tracking-wider text-coco">Ideal para: Calor intenso y día a día</p>
+        </article>
+
+        <!-- Citrus -->
+        <article id="citrus" class="border-2 border-slate-100 rounded-2xl p-8 hover:border-citrus transition-colors bg-white shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <span class="btn-angular bg-citrus text-white text-xs font-bold uppercase tracking-wider px-4 py-1">600 mL</span>
+            <span class="w-4 h-4 rounded-full bg-citrus"></span>
+          </div>
+          <h2 class="font-display italic font-extrabold text-3xl uppercase text-navy mb-3">Citrus</h2>
+          <p class="text-slate-600 mb-4">Explosión cítrica de naranja, mandarina y limón que despierta tus sentidos y repone sales minerales al instante.</p>
+          <p class="text-xs font-bold uppercase tracking-wider text-citrus">Ideal para: Ciclismo, tenis y senderismo</p>
+        </article>
+      </div>
+
+      <!-- Información Nutricional -->
+      <div class="bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-6 space-y-4">
+          <p class="text-cyan font-bold uppercase tracking-widest text-xs">Transparencia en cada botella</p>
+          <h2 class="font-display italic font-extrabold text-3xl sm:text-4xl uppercase text-navy">Información Nutricional</h2>
+          <p class="text-slate-600 text-sm">Porción: 1 botella (600 mL). Fórmula enriquecida con electrolitos, magnesio y vitaminas del complejo B.</p>
+          <div class="grid grid-cols-2 gap-3 pt-2 text-sm">
+            <div class="bg-white p-3 rounded-xl border border-slate-200"><span class="block text-slate-500 text-xs">Energía</span><strong class="text-navy">120 kcal</strong></div>
+            <div class="bg-white p-3 rounded-xl border border-slate-200"><span class="block text-slate-500 text-xs">Sodio</span><strong class="text-navy">120 mg (5% VD)</strong></div>
+            <div class="bg-white p-3 rounded-xl border border-slate-200"><span class="block text-slate-500 text-xs">Magnesio</span><strong class="text-navy">300 mg (13% VD)</strong></div>
+            <div class="bg-white p-3 rounded-xl border border-slate-200"><span class="block text-slate-500 text-xs">Vitaminas B3 + B6</span><strong class="text-navy">50 mg + 1 mg</strong></div>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <img src="assets/etiqueta-mora.jpg" alt="Etiqueta nutricional HidraMax 600 mL" class="w-full rounded-2xl shadow-md" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-navy text-slate-300 py-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <p>© 2026 HidraMax. Hidrata tu energía.</p>
+      <div class="flex gap-6">
+        <a href="sabores.html" class="hover:text-cyan">Sabores</a>
+        <a href="beneficios.html" class="hover:text-cyan">Beneficios</a>
+        <a href="contacto.html" class="hover:text-cyan">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
