@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto — HidraMax</title>
+  <meta name="description" content="Ponte en contacto con el equipo de HidraMax para pedidos, distribución o dudas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { navy: '#061E43', cyan: '#00BDF2' },
+          fontFamily: {
+            display: ['"Barlow Condensed"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>.btn-angular { clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); }</style>
+</head>
+<body class="bg-white text-navy font-sans antialiased selection:bg-cyan selection:text-navy overflow-x-hidden">
+
+  <header class="sticky top-0 inset-x-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-18 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 shrink-0"><img src="assets/logo.jpg" alt="HidraMax" class="h-10 sm:h-11 w-auto object-contain" /></a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-bold uppercase tracking-wider">
+        <a href="index.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-cyan after:transition-all after:duration-300">Inicio</a>
+        <a href="sabores.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-cyan after:transition-all after:duration-300">Sabores</a>
+        <a href="beneficios.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-cyan after:transition-all after:duration-300">Beneficios</a>
+        <a href="nosotros.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-cyan after:transition-all after:duration-300">Nosotros</a>
+        <a href="donde-comprar.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-cyan after:transition-all after:duration-300">Dónde comprar</a>
+        <a href="contacto.html" class="btn-angular bg-cyan text-navy px-6 py-2.5">Contacto</a>
+      </nav>
+      <button id="menu-btn" class="md:hidden p-2 text-navy hover:bg-slate-100" aria-label="Abrir menú">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2 text-sm font-bold uppercase tracking-wider">
+      <a href="index.html" class="block py-2 text-navy hover:text-cyan">Inicio</a>
+      <a href="sabores.html" class="block py-2 text-navy hover:text-cyan">Sabores</a>
+      <a href="beneficios.html" class="block py-2 text-navy hover:text-cyan">Beneficios</a>
+      <a href="nosotros.html" class="block py-2 text-navy hover:text-cyan">Nosotros</a>
+      <a href="donde-comprar.html" class="block py-2 text-navy hover:text-cyan">Dónde comprar</a>
+      <a href="contacto.html" class="btn-angular inline-block bg-cyan text-navy px-6 py-2.5 mt-2">Contacto</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="bg-navy text-white py-14 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p class="text-cyan font-bold uppercase tracking-[0.2em] text-xs mb-3">Estamos para ayudarte</p>
+        <h1 class="font-display italic font-extrabold text-5xl sm:text-6xl uppercase leading-none mb-4">
+          <span class="text-cyan">Contacto</span> directo
+        </h1>
+        <p class="text-slate-300 max-w-2xl text-lg">Escríbenos para pedidos, distribución o cualquier consulta sobre HidraMax.</p>
+      </div>
+    </section>
+
+    <section class="py-16 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <form id="contact-form" class="bg-slate-50 p-8 sm:p-10 rounded-3xl border border-slate-200 space-y-6">
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <label for="nombre" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">Nombre *</label>
+            <input id="nombre" type="text" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:border-cyan bg-white" placeholder="Tu nombre" />
+          </div>
+          <div>
+            <label for="correo" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">Correo electrónico *</label>
+            <input id="correo" type="email" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:border-cyan bg-white" placeholder="correo@ejemplo.com" />
+          </div>
+        </div>
+
+        <div>
+          <label for="telefono" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">Teléfono / WhatsApp (opcional)</label>
+          <input id="telefono" type="tel" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:border-cyan bg-white" placeholder="+52 ..." />
+        </div>
+
+        <div>
+          <label for="mensaje" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">Mensaje *</label>
+          <textarea id="mensaje" rows="4" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:border-cyan bg-white" placeholder="Cuéntanos en qué podemos ayudarte..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-angular bg-cyan text-navy font-extrabold uppercase tracking-wider text-sm px-8 py-4 hover:bg-navy hover:text-white transition-colors">
+          Enviar mensaje
+        </button>
+
+        <p id="form-status" class="hidden text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 p-4 rounded-xl">
+          ¡Gracias! Tu mensaje ha sido recibido. Muy pronto nos pondremos en contacto contigo.
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-navy text-slate-300 py-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <p>© 2026 HidraMax. Hidrata tu energía.</p>
+      <div class="flex gap-6">
+        <a href="sabores.html" class="hover:text-cyan">Sabores</a>
+        <a href="beneficios.html" class="hover:text-cyan">Beneficios</a>
+        <a href="contacto.html" class="hover:text-cyan">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('form-status').classList.remove('hidden');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
