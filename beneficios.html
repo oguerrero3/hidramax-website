@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beneficios — HidraMax</title>
+  <meta name="description" content="Conoce los beneficios de HidraMax: hidratación rápida, reposición de electrolitos, magnesio y vitaminas B3 y B6." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { navy: '#061E43', cyan: '#00BDF2' },
+          fontFamily: {
+            display: ['"Barlow Condensed"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>.btn-angular { clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); }</style>
+</head>
+<body class="bg-white text-navy font-sans antialiased selection:bg-cyan selection:text-navy overflow-x-hidden">
+
+  <header class="sticky top-0 inset-x-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-18 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 shrink-0"><img src="assets/logo.jpg" alt="HidraMax" class="h-10 sm:h-11 w-auto object-contain" /></a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-bold uppercase tracking-wider">
+        <a href="index.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-cyan after:transition-all after:duration-300">Inicio</a>
+        <a href="sabores.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-cyan after:transition-all after:duration-300">Sabores</a>
+        <a href="beneficios.html" class="relative py-1 text-navy after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-cyan">Beneficios</a>
+        <a href="nosotros.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-cyan after:transition-all after:duration-300">Nosotros</a>
+        <a href="donde-comprar.html" class="relative py-1 text-navy/80 hover:text-navy transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-0.5 after:bg-cyan after:transition-all after:duration-300">Dónde comprar</a>
+        <a href="contacto.html" class="btn-angular bg-navy text-white px-6 py-2.5 hover:bg-cyan hover:text-navy transition-colors duration-300">Contacto</a>
+      </nav>
+      <button id="menu-btn" class="md:hidden p-2 text-navy hover:bg-slate-100" aria-label="Abrir menú">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2 text-sm font-bold uppercase tracking-wider">
+      <a href="index.html" class="block py-2 text-navy hover:text-cyan">Inicio</a>
+      <a href="sabores.html" class="block py-2 text-navy hover:text-cyan">Sabores</a>
+      <a href="beneficios.html" class="block py-2 text-cyan">Beneficios</a>
+      <a href="nosotros.html" class="block py-2 text-navy hover:text-cyan">Nosotros</a>
+      <a href="donde-comprar.html" class="block py-2 text-navy hover:text-cyan">Dónde comprar</a>
+      <a href="contacto.html" class="btn-angular inline-block bg-navy text-white px-6 py-2.5 mt-2">Contacto</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="bg-navy text-white py-14 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p class="text-cyan font-bold uppercase tracking-[0.2em] text-xs mb-3">Fórmula de rendimiento</p>
+        <h1 class="font-display italic font-extrabold text-5xl sm:text-6xl uppercase leading-none mb-4">
+          Beneficios <span class="text-cyan">HidraMax</span>
+        </h1>
+        <p class="text-slate-300 max-w-2xl text-lg">Cada botella está pensada para devolverle a tu cuerpo lo que pierde con el esfuerzo y el calor.</p>
+      </div>
+    </section>
+
+    <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-7 rounded-2xl border border-slate-200 bg-white">
+          <div class="w-10 h-10 bg-cyan/15 text-cyan rounded-xl flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h2 class="font-display italic font-bold text-2xl uppercase mb-2">Hidratación rápida</h2>
+          <p class="text-slate-600 text-sm">Absorción ágil para recuperar el equilibrio hídrico cuando más lo necesitas.</p>
+        </div>
+
+        <div class="p-7 rounded-2xl border border-slate-200 bg-white">
+          <div class="w-10 h-10 bg-cyan/15 text-cyan rounded-xl flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+          </div>
+          <h2 class="font-display italic font-bold text-2xl uppercase mb-2">Repone electrolitos</h2>
+          <p class="text-slate-600 text-sm">Aporta sodio, potasio y 300 mg de magnesio para evitar calambres y fatiga.</p>
+        </div>
+
+        <div class="p-7 rounded-2xl border border-slate-200 bg-white">
+          <div class="w-10 h-10 bg-cyan/15 text-cyan rounded-xl flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h2 class="font-display italic font-bold text-2xl uppercase mb-2">Rendimiento y recuperación</h2>
+          <p class="text-slate-600 text-sm">Con vitaminas B3 y B6 que apoyan el metabolismo energético durante y después del ejercicio.</p>
+        </div>
+
+        <div class="p-7 rounded-2xl border border-slate-200 bg-white">
+          <div class="w-10 h-10 bg-cyan/15 text-cyan rounded-xl flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <h2 class="font-display italic font-bold text-2xl uppercase mb-2">Ligera y balanceada</h2>
+          <p class="text-slate-600 text-sm">Solo 120 kcal por botella de 600 mL, pensada para hidratar sin pesadez.</p>
+        </div>
+
+        <div class="p-7 rounded-2xl border border-slate-200 bg-white sm:col-span-2 lg:col-span-2">
+          <div class="w-10 h-10 bg-cyan/15 text-cyan rounded-xl flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          </div>
+          <h2 class="font-display italic font-bold text-2xl uppercase mb-2">Sabor refrescante y natural</h2>
+          <p class="text-slate-600 text-sm">Cuatro sabores frutales que se disfrutan bien fríos en cualquier momento del día.</p>
+        </div>
+      </div>
+
+      <!-- Cuándo tomarlo -->
+      <div class="mt-16 bg-slate-50 rounded-3xl p-8 sm:p-12 border border-slate-200">
+        <h2 class="font-display italic font-extrabold text-3xl sm:text-4xl uppercase text-navy mb-8">¿Cuándo tomar HidraMax?</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-2xl border-l-4 border-cyan">
+            <h3 class="font-bold text-lg text-navy mb-2">Antes</h3>
+            <p class="text-sm text-slate-600">Prepara tu cuerpo antes de entrenar o iniciar una jornada bajo el sol.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl border-l-4 border-navy">
+            <h3 class="font-bold text-lg text-navy mb-2">Durante</h3>
+            <p class="text-sm text-slate-600">Mantén el ritmo reponiendo sales minerales mientras sudas.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl border-l-4 border-cyan">
+            <h3 class="font-bold text-lg text-navy mb-2">Después</h3>
+            <p class="text-sm text-slate-600">Acelera tu recuperación física y recarga tu energía.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-navy text-slate-300 py-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <p>© 2026 HidraMax. Hidrata tu energía.</p>
+      <div class="flex gap-6">
+        <a href="sabores.html" class="hover:text-cyan">Sabores</a>
+        <a href="beneficios.html" class="hover:text-cyan">Beneficios</a>
+        <a href="contacto.html" class="hover:text-cyan">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
